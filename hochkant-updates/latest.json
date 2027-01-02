@@ -1,12 +1,12 @@
 {
- "version": "1.9.7",
- "build": 197,
+ "version": "1.9.8",
+ "build": 198,
  "minBoot": 1,
- "notes": "Foto-Prüfung heilt sich selbst: hängt das Prüf-Fenster, wird es neu gestartet und das Foto nochmal versucht; Selbsttest alle 5 Minuten.",
- "file": "bundle-197.json",
- "sha256": "fe763360608772a076b57a069c5853cb771b6f0c07618a3e8d4d68d4aade3598",
- "size": 371413,
- "date": "2026-12-12T18:58:18.043Z",
+ "notes": "Diagnose: bei Upload-Fehlern genaue Ursache im Fehlerprotokoll und in der Antwort.",
+ "file": "bundle-198.json",
+ "sha256": "edb5b40bb2f7a3891620922ecab40f094dcedb1dc512b54a13a23571812795d5",
+ "size": 372009,
+ "date": "2027-01-02T12:08:40.842Z",
  "exe": {
   "version": "1.8.0",
   "build": 180,
@@ -18,5 +18,5 @@
   "sha256": "40b60f524bd517ca44e65d37252504d0697d613bdba4bf643af197531de42027",
   "size": 118083176
  },
- "sig": "RRIx0I4bfQ7VPZr1DEo/NSv7Fr38E3bdjXHZxx/LIahCMbE2EuN0e0ZlyYWrE6YNh2N3IRqplM2fheQlA4AEAg=="
+ "sig": "THauI8fpOqWkZDjXZ52j80ReBzZ4ewhVvvZ1H5f3DFURPYAb04CuZoIbDhtkfRYvoiZQyt09kMD0Jx9WyzExDg=="
 }
